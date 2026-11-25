@@ -26,4 +26,4 @@ mapSection:
     books or media components that occurred over the previous four weeks.
   heading: Our impact and reach is global
 ---
-ACP featured books at the [Association for Slavic, East European, and Eurasian Studies (ASEEES) Annual Convention](https://acpress.amherst.edu/conferences/2026-07-09-association-for-slavic-east-european-and-eurasian-studies-annual-convention-november-20-23-2025/) in Chicago last week. [Listen to a short interview with translator Carleton Bulkin](https://acpress.amherst.edu/blog/2026-11-14-translator-carleton-bulkin-interview-on-ji%C5%99%C3%AD-kar%C3%A1sek-ze-lvovic-manfred-macmillan/) about Open Access (OA) publishing with ACP!
+Join ACP at the [**CHI Salon** 4:30pm **Dec 2** for **Composers in Conversation**](https://www.amherst.edu/academiclife/colloquia/center-humanistic-inquiry/wednesday-salons/node/947612) about** *[Tributaries](https://www.fulcrum.org/concern/monographs/2n49t519x?locale=en)*,** the critically acclaimed debut album from the New England Jazz Collaborative on ACP Records!
