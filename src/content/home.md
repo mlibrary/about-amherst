@@ -26,4 +26,4 @@ mapSection:
     books or media components that occurred over the previous four weeks.
   heading: Our impact and reach is global
 ---
-Join ACP at the [**CHI Salon** 4:30pm **Dec 2** for **Composers in Conversation**](https://www.amherst.edu/academiclife/colloquia/center-humanistic-inquiry/wednesday-salons/node/947612) about*[Tributaries](https://www.fulcrum.org/concern/monographs/2n49t519x?locale=en)*, the critically acclaimed debut album from the New England Jazz Collaborative on ACP Records!
+Join ACP at the [**CHI Salon** 4:30pm **Dec 2** for **Composers in Conversation**](https://www.amherst.edu/academiclife/colloquia/center-humanistic-inquiry/wednesday-salons/node/947612) about[Tributaries](https://www.fulcrum.org/concern/monographs/2n49t519x?locale=en), the critically acclaimed debut album from the New England Jazz Collaborative on ACP Records!
