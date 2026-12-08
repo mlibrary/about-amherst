@@ -26,4 +26,4 @@ mapSection:
     books or media components that occurred over the previous four weeks.
   heading: Our impact and reach is global
 ---
-Join ACP at the [**CHI Salon** 4:30pm **Dec 2** for **Composers in Conversation**](https://www.amherst.edu/academiclife/colloquia/center-humanistic-inquiry/wednesday-salons/node/947612) about *Tributaries*, the critically acclaimed debut album from the New England Jazz Collaborative on ACP Records!
+Preview ACP Author Interviews: [Carleton Bulkin on translating](https://acpress.amherst.edu/blog/2026-11-14-translator-carleton-bulkin-interview-on-ji%C5%99%C3%AD-kar%C3%A1sek-ze-lvovic-manfred-macmillan/) a turn-of-the-20th-century Czech novel and its legacies via OA publishing.
