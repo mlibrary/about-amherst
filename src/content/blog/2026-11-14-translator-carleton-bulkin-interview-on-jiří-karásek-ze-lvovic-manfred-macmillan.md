@@ -5,7 +5,7 @@ title: Translator Carleton Bulkin interview preview on Jiří Karásek ze Lvovic
 summary: "Translator Carleton Bulkin speaks to ACP intern Audrey about open
   access publishing and its role in shaping knowledge-sharing around the world.
   "
-date: 2026-11-13T19:17:00.000-05:00
+date: 2026-12-08T13:05:00.000-05:00
 ---
 ![](/assets/carleton-bulkin.jpeg)
 
