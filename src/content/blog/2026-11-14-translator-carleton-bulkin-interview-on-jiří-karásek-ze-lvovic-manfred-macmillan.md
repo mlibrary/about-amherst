@@ -15,7 +15,7 @@ Listen or read the captions in the videos!
 
 [Read and download *Manfred Macmillan*](https://www.fulcrum.org/concern/monographs/0c483n26v?locale=en) and other titles for free from **[acpress.amherst.edu](https://acpress.amherst.edu/)**! If you enjoyed this clip, look out for the full interview forthcoming on our website.
 
-<div style="text-align: center;"><video controls width="452">  <source src="/assets/carleton-bulkin-interview-clip-oa-final.mp4" type="video/mp4" /></video></div>
+<div style="text-align: center;"><video controls width="452">  <source src="/assets/carleton-bulkin-interview-clip-Karasek.mp4" type="video/mp4" /></video></div>
 
 
 
